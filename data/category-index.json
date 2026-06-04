@@ -1,0 +1,794 @@
+{
+  "beginner-home-simple-repairs": [
+    {
+      "id": 1,
+      "slug": "the-ultimate-guide-to-beginner-home-simple-repairs",
+      "title": "The Ultimate Guide to Beginner Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.047267",
+      "image": {
+        "id": "30bf0fee2dae20c4ff492b0a0350b98c3e064267d4d583488e1519575fb4c39e",
+        "url": "https://picsum.photos/1164/501?random=268",
+        "alt": "Featured image for: The Ultimate Guide to Beginner Home Simple Repairs",
+        "width": 1164,
+        "height": 501
+      }
+    },
+    {
+      "id": 2,
+      "slug": "beginner-home-simple-repairs-everything-you-need-to-know",
+      "title": "Beginner Home Simple Repairs: Everything You Need to Know",
+      "created_at": "2026-06-04T11:36:36.047522",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Beginner Home Simple Repairs: Everything You Need to Know",
+        "width": 1036,
+        "height": 455
+      }
+    },
+    {
+      "id": 3,
+      "slug": "understanding-beginner-home-simple-repairs",
+      "title": "Understanding Beginner Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.047648",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: Understanding Beginner Home Simple Repairs",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 4,
+      "slug": "beginner-home-simple-repairs-tips-and-best-practices",
+      "title": "Beginner Home Simple Repairs Tips and Best Practices",
+      "created_at": "2026-06-04T11:36:36.047741",
+      "image": {
+        "id": "036d64f863cb3b5e923cf2b45bd4c0f1f19492df6df1eff06b290f0a64f98c1f",
+        "url": "https://picsum.photos/1155/448?random=784",
+        "alt": "Featured image for: Beginner Home Simple Repairs Tips and Best Practices",
+        "width": 1155,
+        "height": 448
+      }
+    },
+    {
+      "id": 5,
+      "slug": "the-history-of-beginner-home-simple-repairs",
+      "title": "The History of Beginner Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.047827",
+      "image": {
+        "id": "fc2ed4e614011e4cafd868311d427791bcec99c3dd6f93e3dbcbcceecfffce43",
+        "url": "https://picsum.photos/1021/440?random=408",
+        "alt": "Featured image for: The History of Beginner Home Simple Repairs",
+        "width": 1021,
+        "height": 440
+      }
+    },
+    {
+      "id": 6,
+      "slug": "beginner-home-simple-repairs-in-2026-current-trends",
+      "title": "Beginner Home Simple Repairs in 2026: Current Trends",
+      "created_at": "2026-06-04T11:36:36.047911",
+      "image": {
+        "id": "036d64f863cb3b5e923cf2b45bd4c0f1f19492df6df1eff06b290f0a64f98c1f",
+        "url": "https://picsum.photos/1155/448?random=784",
+        "alt": "Featured image for: Beginner Home Simple Repairs in 2026: Current Trends",
+        "width": 1155,
+        "height": 448
+      }
+    },
+    {
+      "id": 7,
+      "slug": "future-of-beginner-home-simple-repairs",
+      "title": "Future of Beginner Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.047996",
+      "image": {
+        "id": "30bf0fee2dae20c4ff492b0a0350b98c3e064267d4d583488e1519575fb4c39e",
+        "url": "https://picsum.photos/1164/501?random=268",
+        "alt": "Featured image for: Future of Beginner Home Simple Repairs",
+        "width": 1164,
+        "height": 501
+      }
+    },
+    {
+      "id": 8,
+      "slug": "common-mistakes-in-beginner-home-simple-repairs",
+      "title": "Common Mistakes in Beginner Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.048078",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Common Mistakes in Beginner Home Simple Repairs",
+        "width": 1036,
+        "height": 455
+      }
+    },
+    {
+      "id": 9,
+      "slug": "beginner-home-simple-repairs-for-beginners",
+      "title": "Beginner Home Simple Repairs for Beginners",
+      "created_at": "2026-06-04T11:36:36.048158",
+      "image": {
+        "id": "fc2ed4e614011e4cafd868311d427791bcec99c3dd6f93e3dbcbcceecfffce43",
+        "url": "https://picsum.photos/1021/440?random=408",
+        "alt": "Featured image for: Beginner Home Simple Repairs for Beginners",
+        "width": 1021,
+        "height": 440
+      }
+    },
+    {
+      "id": 10,
+      "slug": "advanced-beginner-home-simple-repairs-techniques",
+      "title": "Advanced Beginner Home Simple Repairs Techniques",
+      "created_at": "2026-06-04T11:36:36.048237",
+      "image": {
+        "id": "30bf0fee2dae20c4ff492b0a0350b98c3e064267d4d583488e1519575fb4c39e",
+        "url": "https://picsum.photos/1164/501?random=268",
+        "alt": "Featured image for: Advanced Beginner Home Simple Repairs Techniques",
+        "width": 1164,
+        "height": 501
+      }
+    }
+  ],
+  "advanced-home-simple-repairs": [
+    {
+      "id": 19,
+      "slug": "the-ultimate-guide-to-advanced-home-simple-repairs",
+      "title": "The Ultimate Guide to Advanced Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.048947",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: The Ultimate Guide to Advanced Home Simple Repairs",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 20,
+      "slug": "advanced-home-simple-repairs-everything-you-need-to-know",
+      "title": "Advanced Home Simple Repairs: Everything You Need to Know",
+      "created_at": "2026-06-04T11:36:36.049025",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Advanced Home Simple Repairs: Everything You Need to Know",
+        "width": 1036,
+        "height": 455
+      }
+    },
+    {
+      "id": 21,
+      "slug": "understanding-advanced-home-simple-repairs",
+      "title": "Understanding Advanced Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.049116",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: Understanding Advanced Home Simple Repairs",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 22,
+      "slug": "advanced-home-simple-repairs-tips-and-best-practices",
+      "title": "Advanced Home Simple Repairs Tips and Best Practices",
+      "created_at": "2026-06-04T11:36:36.049194",
+      "image": {
+        "id": "036d64f863cb3b5e923cf2b45bd4c0f1f19492df6df1eff06b290f0a64f98c1f",
+        "url": "https://picsum.photos/1155/448?random=784",
+        "alt": "Featured image for: Advanced Home Simple Repairs Tips and Best Practices",
+        "width": 1155,
+        "height": 448
+      }
+    },
+    {
+      "id": 23,
+      "slug": "the-history-of-advanced-home-simple-repairs",
+      "title": "The History of Advanced Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.049275",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: The History of Advanced Home Simple Repairs",
+        "width": 1036,
+        "height": 455
+      }
+    },
+    {
+      "id": 24,
+      "slug": "advanced-home-simple-repairs-in-2026-current-trends",
+      "title": "Advanced Home Simple Repairs in 2026: Current Trends",
+      "created_at": "2026-06-04T11:36:36.049352",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: Advanced Home Simple Repairs in 2026: Current Trends",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 25,
+      "slug": "future-of-advanced-home-simple-repairs",
+      "title": "Future of Advanced Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.049427",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Future of Advanced Home Simple Repairs",
+        "width": 1036,
+        "height": 455
+      }
+    },
+    {
+      "id": 26,
+      "slug": "common-mistakes-in-advanced-home-simple-repairs",
+      "title": "Common Mistakes in Advanced Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.049504",
+      "image": {
+        "id": "fc2ed4e614011e4cafd868311d427791bcec99c3dd6f93e3dbcbcceecfffce43",
+        "url": "https://picsum.photos/1021/440?random=408",
+        "alt": "Featured image for: Common Mistakes in Advanced Home Simple Repairs",
+        "width": 1021,
+        "height": 440
+      }
+    },
+    {
+      "id": 27,
+      "slug": "advanced-home-simple-repairs-for-beginners",
+      "title": "Advanced Home Simple Repairs for Beginners",
+      "created_at": "2026-06-04T11:36:36.049583",
+      "image": {
+        "id": "fc2ed4e614011e4cafd868311d427791bcec99c3dd6f93e3dbcbcceecfffce43",
+        "url": "https://picsum.photos/1021/440?random=408",
+        "alt": "Featured image for: Advanced Home Simple Repairs for Beginners",
+        "width": 1021,
+        "height": 440
+      }
+    },
+    {
+      "id": 28,
+      "slug": "advanced-advanced-home-simple-repairs-techniques",
+      "title": "Advanced Advanced Home Simple Repairs Techniques",
+      "created_at": "2026-06-04T11:36:36.049660",
+      "image": {
+        "id": "fc2ed4e614011e4cafd868311d427791bcec99c3dd6f93e3dbcbcceecfffce43",
+        "url": "https://picsum.photos/1021/440?random=408",
+        "alt": "Featured image for: Advanced Advanced Home Simple Repairs Techniques",
+        "width": 1021,
+        "height": 440
+      }
+    }
+  ],
+  "tips-home-simple-repairs": [
+    {
+      "id": 37,
+      "slug": "the-ultimate-guide-to-home-simple-repairs-tips",
+      "title": "The Ultimate Guide to Home Simple Repairs Tips",
+      "created_at": "2026-06-04T11:36:36.050348",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: The Ultimate Guide to Home Simple Repairs Tips",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 38,
+      "slug": "home-simple-repairs-tips-everything-you-need-to-know",
+      "title": "Home Simple Repairs Tips: Everything You Need to Know",
+      "created_at": "2026-06-04T11:36:36.050426",
+      "image": {
+        "id": "036d64f863cb3b5e923cf2b45bd4c0f1f19492df6df1eff06b290f0a64f98c1f",
+        "url": "https://picsum.photos/1155/448?random=784",
+        "alt": "Featured image for: Home Simple Repairs Tips: Everything You Need to Know",
+        "width": 1155,
+        "height": 448
+      }
+    },
+    {
+      "id": 39,
+      "slug": "understanding-home-simple-repairs-tips",
+      "title": "Understanding Home Simple Repairs Tips",
+      "created_at": "2026-06-04T11:36:36.050507",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Understanding Home Simple Repairs Tips",
+        "width": 1036,
+        "height": 455
+      }
+    },
+    {
+      "id": 40,
+      "slug": "home-simple-repairs-tips-tips-and-best-practices",
+      "title": "Home Simple Repairs Tips Tips and Best Practices",
+      "created_at": "2026-06-04T11:36:36.050583",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: Home Simple Repairs Tips Tips and Best Practices",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 41,
+      "slug": "the-history-of-home-simple-repairs-tips",
+      "title": "The History of Home Simple Repairs Tips",
+      "created_at": "2026-06-04T11:36:36.050661",
+      "image": {
+        "id": "30bf0fee2dae20c4ff492b0a0350b98c3e064267d4d583488e1519575fb4c39e",
+        "url": "https://picsum.photos/1164/501?random=268",
+        "alt": "Featured image for: The History of Home Simple Repairs Tips",
+        "width": 1164,
+        "height": 501
+      }
+    },
+    {
+      "id": 42,
+      "slug": "home-simple-repairs-tips-in-2026-current-trends",
+      "title": "Home Simple Repairs Tips in 2026: Current Trends",
+      "created_at": "2026-06-04T11:36:36.050739",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: Home Simple Repairs Tips in 2026: Current Trends",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 43,
+      "slug": "future-of-home-simple-repairs-tips",
+      "title": "Future of Home Simple Repairs Tips",
+      "created_at": "2026-06-04T11:36:36.050820",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Future of Home Simple Repairs Tips",
+        "width": 1036,
+        "height": 455
+      }
+    },
+    {
+      "id": 44,
+      "slug": "common-mistakes-in-home-simple-repairs-tips",
+      "title": "Common Mistakes in Home Simple Repairs Tips",
+      "created_at": "2026-06-04T11:36:36.050910",
+      "image": {
+        "id": "036d64f863cb3b5e923cf2b45bd4c0f1f19492df6df1eff06b290f0a64f98c1f",
+        "url": "https://picsum.photos/1155/448?random=784",
+        "alt": "Featured image for: Common Mistakes in Home Simple Repairs Tips",
+        "width": 1155,
+        "height": 448
+      }
+    },
+    {
+      "id": 45,
+      "slug": "home-simple-repairs-tips-for-beginners",
+      "title": "Home Simple Repairs Tips for Beginners",
+      "created_at": "2026-06-04T11:36:36.050990",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: Home Simple Repairs Tips for Beginners",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 46,
+      "slug": "advanced-home-simple-repairs-tips-techniques",
+      "title": "Advanced Home Simple Repairs Tips Techniques",
+      "created_at": "2026-06-04T11:36:36.051066",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Advanced Home Simple Repairs Tips Techniques",
+        "width": 1036,
+        "height": 455
+      }
+    }
+  ],
+  "history-home-simple-repairs": [
+    {
+      "id": 55,
+      "slug": "the-ultimate-guide-to-home-simple-repairs-history",
+      "title": "The Ultimate Guide to Home Simple Repairs History",
+      "created_at": "2026-06-04T11:36:36.051971",
+      "image": {
+        "id": "036d64f863cb3b5e923cf2b45bd4c0f1f19492df6df1eff06b290f0a64f98c1f",
+        "url": "https://picsum.photos/1155/448?random=784",
+        "alt": "Featured image for: The Ultimate Guide to Home Simple Repairs History",
+        "width": 1155,
+        "height": 448
+      }
+    },
+    {
+      "id": 56,
+      "slug": "home-simple-repairs-history-everything-you-need-to-know",
+      "title": "Home Simple Repairs History: Everything You Need to Know",
+      "created_at": "2026-06-04T11:36:36.052040",
+      "image": {
+        "id": "036d64f863cb3b5e923cf2b45bd4c0f1f19492df6df1eff06b290f0a64f98c1f",
+        "url": "https://picsum.photos/1155/448?random=784",
+        "alt": "Featured image for: Home Simple Repairs History: Everything You Need to Know",
+        "width": 1155,
+        "height": 448
+      }
+    },
+    {
+      "id": 57,
+      "slug": "understanding-home-simple-repairs-history",
+      "title": "Understanding Home Simple Repairs History",
+      "created_at": "2026-06-04T11:36:36.052110",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: Understanding Home Simple Repairs History",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 58,
+      "slug": "home-simple-repairs-history-tips-and-best-practices",
+      "title": "Home Simple Repairs History Tips and Best Practices",
+      "created_at": "2026-06-04T11:36:36.052185",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Home Simple Repairs History Tips and Best Practices",
+        "width": 1036,
+        "height": 455
+      }
+    },
+    {
+      "id": 59,
+      "slug": "the-history-of-home-simple-repairs-history",
+      "title": "The History of Home Simple Repairs History",
+      "created_at": "2026-06-04T11:36:36.052272",
+      "image": {
+        "id": "30bf0fee2dae20c4ff492b0a0350b98c3e064267d4d583488e1519575fb4c39e",
+        "url": "https://picsum.photos/1164/501?random=268",
+        "alt": "Featured image for: The History of Home Simple Repairs History",
+        "width": 1164,
+        "height": 501
+      }
+    },
+    {
+      "id": 60,
+      "slug": "home-simple-repairs-history-in-2026-current-trends",
+      "title": "Home Simple Repairs History in 2026: Current Trends",
+      "created_at": "2026-06-04T11:36:36.052343",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: Home Simple Repairs History in 2026: Current Trends",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 61,
+      "slug": "future-of-home-simple-repairs-history",
+      "title": "Future of Home Simple Repairs History",
+      "created_at": "2026-06-04T11:36:36.052417",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Future of Home Simple Repairs History",
+        "width": 1036,
+        "height": 455
+      }
+    },
+    {
+      "id": 62,
+      "slug": "common-mistakes-in-home-simple-repairs-history",
+      "title": "Common Mistakes in Home Simple Repairs History",
+      "created_at": "2026-06-04T11:36:36.052488",
+      "image": {
+        "id": "036d64f863cb3b5e923cf2b45bd4c0f1f19492df6df1eff06b290f0a64f98c1f",
+        "url": "https://picsum.photos/1155/448?random=784",
+        "alt": "Featured image for: Common Mistakes in Home Simple Repairs History",
+        "width": 1155,
+        "height": 448
+      }
+    },
+    {
+      "id": 63,
+      "slug": "home-simple-repairs-history-for-beginners",
+      "title": "Home Simple Repairs History for Beginners",
+      "created_at": "2026-06-04T11:36:36.052563",
+      "image": {
+        "id": "30bf0fee2dae20c4ff492b0a0350b98c3e064267d4d583488e1519575fb4c39e",
+        "url": "https://picsum.photos/1164/501?random=268",
+        "alt": "Featured image for: Home Simple Repairs History for Beginners",
+        "width": 1164,
+        "height": 501
+      }
+    },
+    {
+      "id": 64,
+      "slug": "advanced-home-simple-repairs-history-techniques",
+      "title": "Advanced Home Simple Repairs History Techniques",
+      "created_at": "2026-06-04T11:36:36.052630",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Advanced Home Simple Repairs History Techniques",
+        "width": 1036,
+        "height": 455
+      }
+    }
+  ],
+  "trending-home-simple-repairs": [
+    {
+      "id": 73,
+      "slug": "the-ultimate-guide-to-trending-home-simple-repairs",
+      "title": "The Ultimate Guide to Trending Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.053233",
+      "image": {
+        "id": "fc2ed4e614011e4cafd868311d427791bcec99c3dd6f93e3dbcbcceecfffce43",
+        "url": "https://picsum.photos/1021/440?random=408",
+        "alt": "Featured image for: The Ultimate Guide to Trending Home Simple Repairs",
+        "width": 1021,
+        "height": 440
+      }
+    },
+    {
+      "id": 74,
+      "slug": "trending-home-simple-repairs-everything-you-need-to-know",
+      "title": "Trending Home Simple Repairs: Everything You Need to Know",
+      "created_at": "2026-06-04T11:36:36.053304",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: Trending Home Simple Repairs: Everything You Need to Know",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 75,
+      "slug": "understanding-trending-home-simple-repairs",
+      "title": "Understanding Trending Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.053375",
+      "image": {
+        "id": "fc2ed4e614011e4cafd868311d427791bcec99c3dd6f93e3dbcbcceecfffce43",
+        "url": "https://picsum.photos/1021/440?random=408",
+        "alt": "Featured image for: Understanding Trending Home Simple Repairs",
+        "width": 1021,
+        "height": 440
+      }
+    },
+    {
+      "id": 76,
+      "slug": "trending-home-simple-repairs-tips-and-best-practices",
+      "title": "Trending Home Simple Repairs Tips and Best Practices",
+      "created_at": "2026-06-04T11:36:36.053440",
+      "image": {
+        "id": "fc2ed4e614011e4cafd868311d427791bcec99c3dd6f93e3dbcbcceecfffce43",
+        "url": "https://picsum.photos/1021/440?random=408",
+        "alt": "Featured image for: Trending Home Simple Repairs Tips and Best Practices",
+        "width": 1021,
+        "height": 440
+      }
+    },
+    {
+      "id": 77,
+      "slug": "the-history-of-trending-home-simple-repairs",
+      "title": "The History of Trending Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.053514",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: The History of Trending Home Simple Repairs",
+        "width": 1036,
+        "height": 455
+      }
+    },
+    {
+      "id": 78,
+      "slug": "trending-home-simple-repairs-in-2026-current-trends",
+      "title": "Trending Home Simple Repairs in 2026: Current Trends",
+      "created_at": "2026-06-04T11:36:36.053579",
+      "image": {
+        "id": "036d64f863cb3b5e923cf2b45bd4c0f1f19492df6df1eff06b290f0a64f98c1f",
+        "url": "https://picsum.photos/1155/448?random=784",
+        "alt": "Featured image for: Trending Home Simple Repairs in 2026: Current Trends",
+        "width": 1155,
+        "height": 448
+      }
+    },
+    {
+      "id": 79,
+      "slug": "future-of-trending-home-simple-repairs",
+      "title": "Future of Trending Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.053651",
+      "image": {
+        "id": "fc2ed4e614011e4cafd868311d427791bcec99c3dd6f93e3dbcbcceecfffce43",
+        "url": "https://picsum.photos/1021/440?random=408",
+        "alt": "Featured image for: Future of Trending Home Simple Repairs",
+        "width": 1021,
+        "height": 440
+      }
+    },
+    {
+      "id": 80,
+      "slug": "common-mistakes-in-trending-home-simple-repairs",
+      "title": "Common Mistakes in Trending Home Simple Repairs",
+      "created_at": "2026-06-04T11:36:36.053716",
+      "image": {
+        "id": "30bf0fee2dae20c4ff492b0a0350b98c3e064267d4d583488e1519575fb4c39e",
+        "url": "https://picsum.photos/1164/501?random=268",
+        "alt": "Featured image for: Common Mistakes in Trending Home Simple Repairs",
+        "width": 1164,
+        "height": 501
+      }
+    },
+    {
+      "id": 81,
+      "slug": "trending-home-simple-repairs-for-beginners",
+      "title": "Trending Home Simple Repairs for Beginners",
+      "created_at": "2026-06-04T11:36:36.053780",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: Trending Home Simple Repairs for Beginners",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 82,
+      "slug": "advanced-trending-home-simple-repairs-techniques",
+      "title": "Advanced Trending Home Simple Repairs Techniques",
+      "created_at": "2026-06-04T11:36:36.053845",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Advanced Trending Home Simple Repairs Techniques",
+        "width": 1036,
+        "height": 455
+      }
+    }
+  ],
+  "tutorials-home-simple-repairs": [
+    {
+      "id": 91,
+      "slug": "the-ultimate-guide-to-home-simple-repairs-tutorials",
+      "title": "The Ultimate Guide to Home Simple Repairs Tutorials",
+      "created_at": "2026-06-04T11:36:36.054540",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: The Ultimate Guide to Home Simple Repairs Tutorials",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 92,
+      "slug": "home-simple-repairs-tutorials-everything-you-need-to-know",
+      "title": "Home Simple Repairs Tutorials: Everything You Need to Know",
+      "created_at": "2026-06-04T11:36:36.054615",
+      "image": {
+        "id": "30bf0fee2dae20c4ff492b0a0350b98c3e064267d4d583488e1519575fb4c39e",
+        "url": "https://picsum.photos/1164/501?random=268",
+        "alt": "Featured image for: Home Simple Repairs Tutorials: Everything You Need to Know",
+        "width": 1164,
+        "height": 501
+      }
+    },
+    {
+      "id": 93,
+      "slug": "understanding-home-simple-repairs-tutorials",
+      "title": "Understanding Home Simple Repairs Tutorials",
+      "created_at": "2026-06-04T11:36:36.054694",
+      "image": {
+        "id": "004d4a1b1fa61dc3b5434347cdedececa521ebdac9c1c6172b6970c120347ea1",
+        "url": "https://picsum.photos/1153/567?random=805",
+        "alt": "Featured image for: Understanding Home Simple Repairs Tutorials",
+        "width": 1153,
+        "height": 567
+      }
+    },
+    {
+      "id": 94,
+      "slug": "home-simple-repairs-tutorials-tips-and-best-practices",
+      "title": "Home Simple Repairs Tutorials Tips and Best Practices",
+      "created_at": "2026-06-04T11:36:36.054810",
+      "image": {
+        "id": "036d64f863cb3b5e923cf2b45bd4c0f1f19492df6df1eff06b290f0a64f98c1f",
+        "url": "https://picsum.photos/1155/448?random=784",
+        "alt": "Featured image for: Home Simple Repairs Tutorials Tips and Best Practices",
+        "width": 1155,
+        "height": 448
+      }
+    },
+    {
+      "id": 95,
+      "slug": "the-history-of-home-simple-repairs-tutorials",
+      "title": "The History of Home Simple Repairs Tutorials",
+      "created_at": "2026-06-04T11:36:36.054910",
+      "image": {
+        "id": "fc2ed4e614011e4cafd868311d427791bcec99c3dd6f93e3dbcbcceecfffce43",
+        "url": "https://picsum.photos/1021/440?random=408",
+        "alt": "Featured image for: The History of Home Simple Repairs Tutorials",
+        "width": 1021,
+        "height": 440
+      }
+    },
+    {
+      "id": 96,
+      "slug": "home-simple-repairs-tutorials-in-2026-current-trends",
+      "title": "Home Simple Repairs Tutorials in 2026: Current Trends",
+      "created_at": "2026-06-04T11:36:36.054987",
+      "image": {
+        "id": "fc2ed4e614011e4cafd868311d427791bcec99c3dd6f93e3dbcbcceecfffce43",
+        "url": "https://picsum.photos/1021/440?random=408",
+        "alt": "Featured image for: Home Simple Repairs Tutorials in 2026: Current Trends",
+        "width": 1021,
+        "height": 440
+      }
+    },
+    {
+      "id": 97,
+      "slug": "future-of-home-simple-repairs-tutorials",
+      "title": "Future of Home Simple Repairs Tutorials",
+      "created_at": "2026-06-04T11:36:36.055064",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Future of Home Simple Repairs Tutorials",
+        "width": 1036,
+        "height": 455
+      }
+    },
+    {
+      "id": 98,
+      "slug": "common-mistakes-in-home-simple-repairs-tutorials",
+      "title": "Common Mistakes in Home Simple Repairs Tutorials",
+      "created_at": "2026-06-04T11:36:36.055136",
+      "image": {
+        "id": "036d64f863cb3b5e923cf2b45bd4c0f1f19492df6df1eff06b290f0a64f98c1f",
+        "url": "https://picsum.photos/1155/448?random=784",
+        "alt": "Featured image for: Common Mistakes in Home Simple Repairs Tutorials",
+        "width": 1155,
+        "height": 448
+      }
+    },
+    {
+      "id": 99,
+      "slug": "home-simple-repairs-tutorials-for-beginners",
+      "title": "Home Simple Repairs Tutorials for Beginners",
+      "created_at": "2026-06-04T11:36:36.055208",
+      "image": {
+        "id": "036d64f863cb3b5e923cf2b45bd4c0f1f19492df6df1eff06b290f0a64f98c1f",
+        "url": "https://picsum.photos/1155/448?random=784",
+        "alt": "Featured image for: Home Simple Repairs Tutorials for Beginners",
+        "width": 1155,
+        "height": 448
+      }
+    },
+    {
+      "id": 100,
+      "slug": "advanced-home-simple-repairs-tutorials-techniques",
+      "title": "Advanced Home Simple Repairs Tutorials Techniques",
+      "created_at": "2026-06-04T11:36:36.055277",
+      "image": {
+        "id": "b7565f2ef64949a88d33562666552ae1faff03413f2de136e2ba7babeb232794",
+        "url": "https://picsum.photos/1036/455?random=808",
+        "alt": "Featured image for: Advanced Home Simple Repairs Tutorials Techniques",
+        "width": 1036,
+        "height": 455
+      }
+    }
+  ]
+}

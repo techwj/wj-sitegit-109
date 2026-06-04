@@ -1,0 +1,59 @@
+{
+  "siteId": "home-simple-repairs",
+  "generatedAt": "2026-06-04T11:36:36.111683",
+  "categories": [
+    "beginner-home-simple-repairs",
+    "advanced-home-simple-repairs",
+    "tips-home-simple-repairs",
+    "history-home-simple-repairs",
+    "trending-home-simple-repairs",
+    "tutorials-home-simple-repairs"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-home-simple-repairs",
+      "category_name": "Beginner Home Simple Repairs"
+    },
+    {
+      "category_slug": "advanced-home-simple-repairs",
+      "category_name": "Advanced Home Simple Repairs"
+    },
+    {
+      "category_slug": "tips-home-simple-repairs",
+      "category_name": "Home Simple Repairs Tips"
+    },
+    {
+      "category_slug": "history-home-simple-repairs",
+      "category_name": "Home Simple Repairs History"
+    },
+    {
+      "category_slug": "trending-home-simple-repairs",
+      "category_name": "Trending Home Simple Repairs"
+    },
+    {
+      "category_slug": "tutorials-home-simple-repairs",
+      "category_name": "Home Simple Repairs Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "home-simple-repairs",
+    "color_scheme": {
+      "name": "Purple Dream",
+      "primary": "#6b21a8",
+      "secondary": "#a855f7",
+      "accent": "#d8b4fe",
+      "background": "#faf5ff",
+      "text": "#581c87",
+      "light": "#f3e8ff"
+    },
+    "font": {
+      "family": "Inter, system-ui, -apple-system, sans-serif",
+      "heading": "Inter",
+      "body": "Inter"
+    },
+    "layout": "centered",
+    "site_title": "Home Simple Repairs Central",
+    "articles_per_row": 1
+  }
+}

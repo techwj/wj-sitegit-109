@@ -1,0 +1,88 @@
+# Validation Report - home-simple-repairs
+
+Generated: 2026-06-04T11:36:36.111395
+
+## Passed
+
+- ✓ Required file exists: privacy.html
+- ✓ Required file exists: cookie-policy.html
+- ✓ Required file exists: terms.html
+- ✓ Required file exists: ad-policy.html
+- ✓ Required file exists: contact.html
+- ✓ Required file exists: about.html
+- ✓ Required file exists: dmca.html
+- ✓ Required file exists: accessibility.html
+- ✓ Suggested file exists: data-request.html
+- ✓ Suggested file exists: do-not-sell.html
+- ✓ Suggested file exists: third-party-disclosure.html
+- ✓ Suggested file exists: disclaimer.html
+- ✓ Suggested file exists: external-link-policy.html
+- ✓ Suggested file exists: content-policy.html
+- ✓ Suggested file exists: security-policy.html
+- ✓ Suggested file exists: children-privacy.html
+- ✓ Suggested file exists: refund-policy.html
+- ✓ Suggested file exists: faq.html
+- ✓ Suggested file exists: press-kit.html
+- ✓ Suggested file exists: feedback.html
+- ✓ Suggested file exists: code-of-conduct.html
+- ✓ Article word count OK: The Ultimate Guide to Beginner Home Simple Repairs
+- ✓ Article word count OK: Beginner Home Simple Repairs: Everything You Need to Know
+- ✓ Article word count OK: Understanding Beginner Home Simple Repairs
+- ✓ Article word count OK: Beginner Home Simple Repairs Tips and Best Practices
+- ✓ Article word count OK: The History of Beginner Home Simple Repairs
+- ✓ Article word count OK: Beginner Home Simple Repairs in 2026: Current Trends
+- ✓ Article word count OK: Future of Beginner Home Simple Repairs
+- ✓ Article word count OK: Common Mistakes in Beginner Home Simple Repairs
+- ✓ Article word count OK: Beginner Home Simple Repairs for Beginners
+- ✓ Article word count OK: Advanced Beginner Home Simple Repairs Techniques
+- ✓ Article word count OK: The Ultimate Guide to Advanced Home Simple Repairs
+- ✓ Article word count OK: Advanced Home Simple Repairs: Everything You Need to Know
+- ✓ Article word count OK: Understanding Advanced Home Simple Repairs
+- ✓ Article word count OK: Advanced Home Simple Repairs Tips and Best Practices
+- ✓ Article word count OK: The History of Advanced Home Simple Repairs
+- ✓ Article word count OK: Advanced Home Simple Repairs in 2026: Current Trends
+- ✓ Article word count OK: Future of Advanced Home Simple Repairs
+- ✓ Article word count OK: Common Mistakes in Advanced Home Simple Repairs
+- ✓ Article word count OK: Advanced Home Simple Repairs for Beginners
+- ✓ Article word count OK: Advanced Advanced Home Simple Repairs Techniques
+- ✓ Article word count OK: The Ultimate Guide to Home Simple Repairs Tips
+- ✓ Article word count OK: Home Simple Repairs Tips: Everything You Need to Know
+- ✓ Article word count OK: Understanding Home Simple Repairs Tips
+- ✓ Article word count OK: Home Simple Repairs Tips Tips and Best Practices
+- ✓ Article word count OK: The History of Home Simple Repairs Tips
+- ✓ Article word count OK: Home Simple Repairs Tips in 2026: Current Trends
+- ✓ Article word count OK: Future of Home Simple Repairs Tips
+- ✓ Article word count OK: Common Mistakes in Home Simple Repairs Tips
+- ✓ Article word count OK: Home Simple Repairs Tips for Beginners
+- ✓ Article word count OK: Advanced Home Simple Repairs Tips Techniques
+- ✓ Article word count OK: The Ultimate Guide to Home Simple Repairs History
+- ✓ Article word count OK: Home Simple Repairs History: Everything You Need to Know
+- ✓ Article word count OK: Understanding Home Simple Repairs History
+- ✓ Article word count OK: Home Simple Repairs History Tips and Best Practices
+- ✓ Article word count OK: The History of Home Simple Repairs History
+- ✓ Article word count OK: Home Simple Repairs History in 2026: Current Trends
+- ✓ Article word count OK: Future of Home Simple Repairs History
+- ✓ Article word count OK: Common Mistakes in Home Simple Repairs History
+- ✓ Article word count OK: Home Simple Repairs History for Beginners
+- ✓ Article word count OK: Advanced Home Simple Repairs History Techniques
+- ✓ Article word count OK: The Ultimate Guide to Trending Home Simple Repairs
+- ✓ Article word count OK: Trending Home Simple Repairs: Everything You Need to Know
+- ✓ Article word count OK: Understanding Trending Home Simple Repairs
+- ✓ Article word count OK: Trending Home Simple Repairs Tips and Best Practices
+- ✓ Article word count OK: The History of Trending Home Simple Repairs
+- ✓ Article word count OK: Trending Home Simple Repairs in 2026: Current Trends
+- ✓ Article word count OK: Future of Trending Home Simple Repairs
+- ✓ Article word count OK: Common Mistakes in Trending Home Simple Repairs
+- ✓ Article word count OK: Trending Home Simple Repairs for Beginners
+- ✓ Article word count OK: Advanced Trending Home Simple Repairs Techniques
+- ✓ Article word count OK: The Ultimate Guide to Home Simple Repairs Tutorials
+- ✓ Article word count OK: Home Simple Repairs Tutorials: Everything You Need to Know
+- ✓ Article word count OK: Understanding Home Simple Repairs Tutorials
+- ✓ Article word count OK: Home Simple Repairs Tutorials Tips and Best Practices
+- ✓ Article word count OK: The History of Home Simple Repairs Tutorials
+- ✓ Article word count OK: Home Simple Repairs Tutorials in 2026: Current Trends
+- ✓ Article word count OK: Future of Home Simple Repairs Tutorials
+- ✓ Article word count OK: Common Mistakes in Home Simple Repairs Tutorials
+- ✓ Article word count OK: Home Simple Repairs Tutorials for Beginners
+- ✓ Article word count OK: Advanced Home Simple Repairs Tutorials Techniques
+- ✓ Ad configuration validated
